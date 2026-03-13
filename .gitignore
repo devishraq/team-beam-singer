@@ -1,0 +1,67 @@
+# Build directories
+build/
+Build/
+cmake_install.cmake
+CMakeCache.txt
+CMakeFiles/
+
+# Compiled binaries and libraries
+*.o
+*.a
+*.so
+*.dylib
+beam_sim
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+ENV/
+*.egg-info/
+dist/
+.pytest_cache/
+
+# Geant4 data (large, version-controlled separately)
+geant4-data/
+Geant4-*/
+
+# ROOT files (optional - comment out if you want to track these)
+*.root
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Editor and IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.project
+.cproject
+.settings/
+
+# OS specific
+Thumbs.db
+*.tmp
+
+# Temporary files
+*.bak
+# LaTeX artifacts
+*.tex
+*.aux
+*.log
+*.out
+*.toc
+*.pdf
+*.fdb_latexmk
+*.fls
+*.synctex.gz
+
+# Simulation data
+*.csv
+geant4_comparison.png

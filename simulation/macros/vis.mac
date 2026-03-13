@@ -1,0 +1,9 @@
+/vis/open OGL 800x600-0+0
+/vis/viewer/set/style wireframe
+/vis/drawVolume
+/vis/scene/add/axes 0 0 0 10 cm
+/vis/scene/add/trajectories smooth
+/vis/scene/endOfEventAction accumulate
+/vis/viewer/set/viewpointThetaPhi 60 30
+/vis/viewer/zoom 1.2
+/run/initialize
